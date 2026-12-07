@@ -1,4 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>meesvandongen/renovate-config"]
+  "extends": ["github>meesvandongen/renovate-config"],
+  "packageRules": [
+    {
+      "description": "bincode 3.0.0 is a tombstone release that only contains a compile_error! (the project ended); stay on 2.x until it is replaced",
+      "matchPackageNames": ["bincode"],
+      "allowedVersions": "<3"
+    }
+  ]
 }
